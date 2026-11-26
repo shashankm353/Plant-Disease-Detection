@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+static/uploads/*
+!static/uploads/Readme.md
+.DS_Store
